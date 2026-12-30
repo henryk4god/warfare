@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded', function() {
         const dateStr = formatDate(date);
         
         // Fetch from prayer.json file
-        fetch('prayer.json')
+        fetch('https://gist.githubusercontent.com/henryk4god/f44a41e20a11861162de73a88103e13b/raw/7b0f4e3e71f90250648971fe63ae01c03dab5cd0/prayer.json')
             .then(response => {
                 if (!response.ok) throw new Error('Network response was not ok');
                 return response.json();
